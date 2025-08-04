@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+/>
+    <title>Umar - Portfolio</title>
+    <a href="#top" class="home-icon">
+        <i class="fas fa-home"></i>
+      </a>
+      <link rel="stylesheet" href="protfolio.css">
+  </head>
+  <body id="top">
+   <header> <nav>
+    <div class="left">
+      <div class="name">Umar Azlan Portfolio</div>
+      <div class="contact-info" style="margin-top: 10px;">
+  <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 4px;">
+    <i class="fas fa-envelope"></i>
+    <a href="mailto:umar@example.com" style="text-decoration: none; color: inherit;">umar@example.com</a>
+  </div>
+  <div style="display: flex; align-items: center; gap: 8px;">
+    <i class="fas fa-phone"></i>
+    <a href="tel:+1234567890" style="text-decoration: none; color: inherit;">+123-456-7890</a>
+  </div>
+</div>
+
+    </div>
+    <ul>
+      <li><a href="#About">About</a></li>
+      <li><a href="#Skills">Skills</a></li>
+      <li><a href="#Projects">Projects</a></li>
+      <li><a href="#Recommendations">Recommendations</a></li>
+    </ul>
+  </nav></header>
+  <main>
+    <section id="About"class="firstsection">
+        <div class="leftsection"><img src="ab.png" alt=""></div></div>
+        <div class="rightsection">My Name is <span class="purple">Umar Azlan Khan</span>
+            <div>and I am a passionate and a Frontend developher.</div>
+            
+            <span id="element"></span>
+        </div>
+        </section>
+        <section id="Skills" class="skills-section">
+            <h2 class="skil">Skills</h2>
+            <div class="skills-scroll">
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
+                <p>HTML</p>
+                <span>2 years experience</span>
+              </div>
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+                <p>JavaScript</p>
+                <span>1.5 years experience</span>
+              </div>
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+                <p>Java</p>
+                <span>0.5 years experience</span>
+              </div>
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+                <p>React</p>
+                <span>1 year experience</span>
+              </div>
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" />
+                <p>Node.js</p>
+                <span>1 year experience</span>
+              </div>
+              <div class="skill-box">
+                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
+                <p>CSS</p>
+                <span>2 years experience</span>
+              </div>
+            </div>
+            </section>
+            <section id="Projects" class="projects-section">
+                <h2 style="margin-bottom: 30px;">Projects</h2>
+                
+                <div class="project">
+                  <h3>Chatbot</h3>
+                  <p>• Developed a secure website integrated with chatbot for an automobile client using HTML, CSS, JavaScript, and IBM Watson Assistant</p>
+                </div>
+                <hr>
+              
+                <div class="project">
+                  <h3>Sentiment Analyzer</h3>
+                  <p>• Developed and deployed a sentiment analyzer for the box reviews section of an eCommerce platform using IBM NLU</p>
+                </div>
+                <hr>
+              
+                <div class="project">
+                  <h3>Fashion Website</h3>
+                  <p>• Created a styled multi-page website for a new player in the fashion industry and integrated it with a shopping cart, using Stripe for payment gateway</p>
+                </div>
+              
+              </section>
+                   
+              <section id="Recommendations" class="recommendations-section" style="padding: 40px; background-color: white;">
+                <h2 style="color: blueviolet; font-size: 1.8rem; margin-bottom: 30px;">Recommendations</h2>
+              
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; justify-content: center;">
+                  <div style="background: white; border: 1px solid #ccc; border-radius: 10px; padding: 15px; width: 300px;">
+                    <p style="font-style: italic;">" Jane is a very quick learner and quickly grasps key concepts of Web development. She sets a great attitude & she is an excellent team player. She is curious and asks the right questions. She takes initiative within a team and has potential to lead the team. "</p>
+                  </div>
+              
+                  <div style="background: white; border: 1px solid #ccc; border-radius: 10px; padding: 15px; width: 300px;">
+                    <p style="font-style: italic;">" Working with Jane has been an awesome experience. She is highly knowledgeable and always goes the extra step to make sure everything is right. For my future projects that need her expertise I would definitely want to work with her again. "</p>
+                  </div>
+              
+                  <div style="background: white; border: 1px solid #ccc; border-radius: 10px; padding: 15px; width: 300px;">
+                    <p style="font-style: italic;">" I had worked along with Jane during the initial phases of our venture which needed Web development. She is a committed resource who has in depth knowledge about the domain. She will be an asset for any organisation! "</p>
+                  </div>
+                </div>
+              
+                <div style="margin-top: 40px;">
+                  <h3 style="margin-bottom: 30px; margin-left: 450px;">Leave a Recommendation</h3>
+                  <form id="recommendation-form" style="display: flex; flex-direction: column; gap: 10px; max-width: 500px; margin: auto;">
+                    <input type="text" id="name" placeholder="Name (Optional)" style="padding: 10px;">
+                    <textarea id="message" rows="4" placeholder="Message" style="padding: 10px;"></textarea>
+                    <button type="submit" style="padding: 10px; background-color: white; color: purple; border: 2px solid purple; border-radius: 5px;">Submit</button>
+                  </form>
+              
+                  <div id="popup" style="display: none; background-color: #d4edda; color: #155724; padding: 10px; margin-top: 10px; border: 1px solid #c3e6cb; border-radius: 5px; text-align: center;">
+                    Thank you for submitting a recommendation!
+                  </div>
+                </div>
+              </section>
+              
+              
+  </main>
+  <script src="portfolio.js"></script>
+  <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+  <script>
+    var typed = new Typed('#element', {
+      strings: ['Web Developher', 'Video Editor','Programmer'],
+      typeSpeed: 50,
+    });
+  </script>
+  </body>
+</html>
